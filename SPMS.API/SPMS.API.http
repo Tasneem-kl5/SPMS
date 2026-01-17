@@ -1,0 +1,6 @@
+@SPMS.API_HostAddress = http://localhost:5253
+
+GET {{SPMS.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

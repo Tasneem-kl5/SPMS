@@ -1,0 +1,12 @@
+c:\Users\LENOVO\Desktop\GP\SPMS.Core\bin\Debug\net10.0\SPMS.Core.deps.json
+c:\Users\LENOVO\Desktop\GP\SPMS.Core\bin\Debug\net10.0\SPMS.Core.dll
+c:\Users\LENOVO\Desktop\GP\SPMS.Core\bin\Debug\net10.0\SPMS.Core.pdb
+c:\Users\LENOVO\Desktop\GP\SPMS.Core\obj\Debug\net10.0\SPMS.Core.csproj.AssemblyReference.cache
+c:\Users\LENOVO\Desktop\GP\SPMS.Core\obj\Debug\net10.0\SPMS.Core.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\LENOVO\Desktop\GP\SPMS.Core\obj\Debug\net10.0\SPMS.Core.AssemblyInfoInputs.cache
+c:\Users\LENOVO\Desktop\GP\SPMS.Core\obj\Debug\net10.0\SPMS.Core.AssemblyInfo.cs
+c:\Users\LENOVO\Desktop\GP\SPMS.Core\obj\Debug\net10.0\SPMS.Core.csproj.CoreCompileInputs.cache
+c:\Users\LENOVO\Desktop\GP\SPMS.Core\obj\Debug\net10.0\SPMS.Core.dll
+c:\Users\LENOVO\Desktop\GP\SPMS.Core\obj\Debug\net10.0\refint\SPMS.Core.dll
+c:\Users\LENOVO\Desktop\GP\SPMS.Core\obj\Debug\net10.0\SPMS.Core.pdb
+c:\Users\LENOVO\Desktop\GP\SPMS.Core\obj\Debug\net10.0\ref\SPMS.Core.dll
